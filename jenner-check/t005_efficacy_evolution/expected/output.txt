@@ -1,0 +1,6 @@
+                Percent evolution from baseline per subject (t005, adapted from Efficacy_Parameters.sas)
+
+  SUBJID  Handicaps  _NAME_  Baseline  W004  W008  W012  W004_Evolution_Rate  W008_Evolution_Rate  W012_Evolution_Rate
+1001-001  HAMD       Score         22    18    14    10      -18                  -36                  -55
+1001-002  HAMD       Score         20    19    17    15       -5                  -15                  -25
+

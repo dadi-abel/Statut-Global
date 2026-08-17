@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-17T07:50:18Z",
+  "_captured_run_id": "r_33812eb581724e858a0ee9bef87ed994",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote BRANDO1 (3 rows, 6 columns).",
+    "NOTE: Table scr_failed_patient created.",
+    "NOTE: PROC PRINT completed: 3 observations printed, 6 variables",
+    "NOTE: PROC PRINT completed: 2 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

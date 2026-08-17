@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_query_aging",
+  "source_file": "AB15003_Metrics.sas",
+  "source_blob_sha": "ced6e2cdadcc6187914678e14d2ffbee9eabaabb",
+  "source_commit": "24d6465e3a803bf728f18b64536caef9391db2cc",
+  "notes": "Adapted the query-aging block (lines ~514-589): splits data-management queries by status, computes an Age_Days1 numeric from a text column, counts open queries overall and open queries aged past 30 days per site with a Total row appended. Mocked the ARISGLOBAL 'Query Listings Report' Excel export (DQUERY) with 5 inline rows. Aging/count/Total-row logic unchanged from the original script."
+}

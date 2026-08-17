@@ -1,0 +1,9 @@
+                           AE date-consistency flags (t002, adapted from AB15003_Metrics.sas)
+
+  SUBJID  AESPID                   AETERM  CREATED ON  CREATED ON  AEONGO  AESER                                       FLAG
+1001-001  AE01    Headache                  01JUL2021   03JUL2021  No      No
+1001-001  AE02    Nausea                    10JUL2021           .  Yes     No
+1001-002  AE03    Injection-site-reaction   12JUL2021   08JUL2021  No      No     Start date before end date
+1002-001  AE04    Fatigue                   01AUG2021   15AUG2021  Yes     No     AE has an end date, but ongoing is ticked
+1002-002  AE05    Dizziness                 03AUG2021           .  No      Yes
+

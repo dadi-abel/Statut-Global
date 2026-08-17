@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T07:50:18Z",
+  "_captured_run_id": "r_b5293a12b517437dbacb9e226b658698",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Open_quieries2 (3 rows, 2 columns).",
+    "NOTE: Wrote Open_quieries302 (3 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,86 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA DQUERY
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote DQUERY (5 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table DQUERY2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA Open_queries
+
+
+NOTE: Read 3 rows from DQUERY2.
+NOTE: Wrote Open_queries (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table Open_quieries1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table Total_Open_Queries created.
+NOTE: PROC SQL statement used.
+NOTE: DATA Total_Open_Queries1
+
+
+NOTE: Read 1 rows from Total_Open_Queries.
+NOTE: Wrote Total_Open_Queries1 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Open_quieries2
+
+
+NOTE: Read 2 rows from Open_quieries1.
+NOTE: Read 1 rows from Total_Open_Queries1.
+NOTE: Wrote Open_quieries2 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Open_queries3
+
+
+NOTE: Read 2 rows from DQUERY2.
+NOTE: Wrote Open_queries3 (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table Open_quieries_301 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table Total_Open_Queries_30 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA Total_Open_Queries_301
+
+
+NOTE: Read 1 rows from Total_Open_Queries_30.
+NOTE: Wrote Total_Open_Queries_301 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Open_quieries302
+
+
+NOTE: Read 2 rows from Open_quieries_301.
+NOTE: Read 1 rows from Total_Open_Queries_301.
+NOTE: Wrote Open_quieries302 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Open_quieries2
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC PRINT data=Open_quieries302
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
