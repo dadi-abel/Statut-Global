@@ -1,0 +1,47 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA REP_NORMALIZED_DATA
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote REP_NORMALIZED_DATA (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=REP_NORMALIZED_DATA
+
+NOTE: Read 8 rows from REP_NORMALIZED_DATA.
+NOTE: Wrote abc (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=abc
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_dbb0ecc769e849599c65bfaa570d8436/work/862292cb-e3e4-4408-8236-6fe92846a132/xyz.avro.
+NOTE: DATA final1
+
+
+NOTE: Read 2 rows from xyz.
+NOTE: Wrote final1 (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=final1
+
+NOTE: PROC CONTENTS: OUT=contents created with 7 variables
+NOTE: PROC CONTENTS: data=final1 obs=2 vars=7 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable VARLIST = SUBJID Handicaps _NAME_ Baseline W004 W008 W012
+NOTE: PROC SQL statement used.
+SUBJID Handicaps _NAME_ Baseline W004 W008 W012
+NOTE: DATA final2
+
+
+NOTE: Read 2 rows from final1.
+NOTE: Wrote final2 (2 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=final2
+
+NOTE: PROC PRINT completed: 2 observations printed, 10 variables

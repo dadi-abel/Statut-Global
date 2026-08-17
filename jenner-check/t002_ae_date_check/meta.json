@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ae_date_check",
+  "source_file": "AB15003_Metrics.sas",
+  "source_blob_sha": "ced6e2cdadcc6187914678e14d2ffbee9eabaabb",
+  "source_commit": "24d6465e3a803bf728f18b64536caef9391db2cc",
+  "notes": "Adapted the adverse-event date-consistency check (lines ~1189-1263): parses AE start/end dates (compress + cats + input date9.), flags start-after-end, end-before-start, and 'ongoing but has an end date' inconsistencies via a CASE expression. Mocked AB15003.rep_ae with 5 inline AE rows built to exercise each flag branch. Date-parsing and flagging logic unchanged from the original script."
+}

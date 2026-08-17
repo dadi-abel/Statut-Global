@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_screen_failure",
+  "source_file": "AB15003_Metrics.sas",
+  "source_blob_sha": "ced6e2cdadcc6187914678e14d2ffbee9eabaabb",
+  "source_commit": "24d6465e3a803bf728f18b64536caef9391db2cc",
+  "notes": "Adapted the screen-failure detection block (lines ~159-241): join visit/randomization/IWRS tables, compute days-since-screening via intck, flag SCR_FAIL, count flagged patients by site. Mocked REP_VD/REP_RANDOMIZATION/IWRS/SCREENED with small inline datalines shaped like the original ARISGLOBAL EDC and IWRS exports; used a fixed reference date instead of today() for reproducibility. Join/date-diff/flag logic unchanged from the original script."
+}

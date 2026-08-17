@@ -1,0 +1,81 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA REP_VD
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote REP_VD (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=REP_VD
+
+NOTE: Read 5 rows from REP_VD.
+NOTE: Wrote REP_VD (5 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA REP_RANDOMIZATION
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote REP_RANDOMIZATION (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=REP_RANDOMIZATION
+
+NOTE: Read 2 rows from REP_RANDOMIZATION.
+NOTE: Wrote REP_RANDOMIZATION (2 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA IWRS
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote IWRS (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SCREENED
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote SCREENED (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table REP_VD_RANDO created.
+NOTE: PROC SQL statement used.
+NOTE: DATA REP_VD_RANDO1
+
+
+NOTE: Read 3 rows from REP_VD_RANDO.
+NOTE: Wrote REP_VD_RANDO1 (3 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table REP_VD_RANDO2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA BRANDO1
+
+
+NOTE: Read 3 rows from REP_VD_RANDO2.
+NOTE: Wrote BRANDO1 (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table scr_failed_patient created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=BRANDO1
+
+NOTE: PROC PRINT completed: 3 observations printed, 6 variables
+NOTE: PROC PRINT data=scr_failed_patient
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

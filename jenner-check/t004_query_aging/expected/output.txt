@@ -1,0 +1,14 @@
+                     Open queries by site, with Total row (t004, adapted from AB15003_Metrics.sas)
+
+ site  Number_of_open_queries
+1001                        2
+1002                        1
+Total                       3
+
+                                        Open queries aged over 30 days, by site
+
+ site  Number_of_open_queries30
+1001                          1
+1002                          1
+Total                         2
+

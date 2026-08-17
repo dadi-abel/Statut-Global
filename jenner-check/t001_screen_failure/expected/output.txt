@@ -1,0 +1,13 @@
+                           Screen failure detection (t001, adapted from AB15003_Metrics.sas)
+
+Site  Patient Number (eCRF)  Patient Number (IWRS)  Date Of visit Of Screening  Number Of Day Between Date Of visit Of Screening and Today  Detected a Potential Screen Failure
+1001  1001-002                                                               .                                                           .  No
+1001  1001-003                                                               .                                                           .  No
+1002  1002-002                                                               .                                                           .  No
+
+                                          Screen-failed patient count by site
+
+Site  Detected_Screen_Failed_Patient
+1001                               2
+1002                               1
+

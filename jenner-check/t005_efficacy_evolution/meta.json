@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_efficacy_evolution",
+  "source_file": "Efficacy_Parameters.sas",
+  "source_blob_sha": "644d90840242b0990f493bffa249e550ebbb7641",
+  "source_commit": "24d6465e3a803bf728f18b64536caef9391db2cc",
+  "notes": "Adapted the percent-evolution-from-baseline calculation (lines ~148-217): double-transposes a per-visit efficacy score table so weeks become columns, then computes percent change from baseline for each week using PUT(...,percentn7.). Mocked metrics.REP_NORMALIZED_DATA with a small long-format HAMD score dataset for 2 subjects across Baseline/W004/W008/W012. Transpose + percent-change logic unchanged from the original script (simplified to 3 weeks instead of the original's full week list)."
+}
